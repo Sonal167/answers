@@ -1,0 +1,10 @@
+Student job board | July–September 2026
+Planning note for October
+
+Referrals generated 10.7 hires per 100 applications (13 of 121), the highest rate overall. Search delivered the most hires (25 of 439). Referrals led in Design and Marketing, search in Data and Finance, college in Operations and email in Software. I would avoid shifting budgets on these rankings alone. Finance had only one hire, and 15 applications lacked a source.
+
+Employers shortlisted 48.4% of applications that completed all four steps (195 of 403), compared with 9.3% of those completing fewer steps (74 of 797). That 39.1 percentage point gap may partly reflect applicant motivation or fit. We cannot infer that finishing the form caused the difference.
+
+Among applications that received a reply, the median wait was three days for paid roles and seven for unpaid roles. At extraction, 13.1% of paid applications and 29.6% of unpaid applications still had no reply. Some may hear back later. Excluding September left a similar gap.
+
+The gap warrants a low-cost trial. Next month, randomly assign half of employers offering unpaid roles to receive a reminder after three days of silence. Compare the share of applications answered within seven days across groups, allowing each application a full week of follow-up.
